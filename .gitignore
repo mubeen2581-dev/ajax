@@ -1,0 +1,102 @@
+# Ajax Project .gitignore
+
+# Uploaded Files
+uploads/*
+!uploads/.gitkeep
+
+# Database Configuration (if you create environment-specific configs)
+config.php
+database.php
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+error.log
+access.log
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node.js (if you add npm packages later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Composer (if you add PHP dependencies)
+vendor/
+composer.lock
+
+# Cache Files
+cache/
+*.cache
+
+# Session Files
+sessions/
+*.sess
+
+# Backup Files
+*.bak
+*.backup
+backup/
+backups/
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# PHP specific
+*.php~
+.phpunit.result.cache
+
+# Database dumps
+*.sql
+*.sqlite
+*.db
+
+# Sensitive Information
+passwords.txt
+secrets.txt
+private_keys/
+
+# Test Files (optional - remove if you want to track test files)
+test_db.php
+
+# Build/Distribution Files (if you add build processes)
+dist/
+build/
+public/
+
+# Documentation builds
+docs/_build/
+
+# Coverage reports
+coverage/
+*.coverage
+
+# Local development files
+local_config.php
+dev_settings.php
